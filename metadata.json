@@ -1,0 +1,6 @@
+{
+  "name": "SRBMPR 1-Second Algorithm Execution Protocol",
+  "description": "Institutional quantitative specification, pre-flight gate validation, and professional PDF generation for the SRBMPR 1-Second High-Frequency Algorithm Execution Protocol.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
